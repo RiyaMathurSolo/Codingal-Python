@@ -7,3 +7,4 @@ priya = "20th May"
 print("Priya's birthday is on", priya)
 friend_name = input("\nEnter your friend's name: ")
 friend_birthday = input("Enter your friend's birthday: ")
+print("\n", friend_name, "'s birthday is on", friend_birthday)
